@@ -53,7 +53,7 @@ If this policy changes, the updated version will be posted at this URL with a ne
 
 If you have any question about this policy or the app, contact us at:
 
-**Email: your-email@example.com**
+**Email: david.95@live.cn**
 
 ---
 
